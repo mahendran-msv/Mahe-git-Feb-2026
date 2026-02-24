@@ -1,1 +1,2 @@
 Hello Mahe
+The functionality added for checking branch strategy
