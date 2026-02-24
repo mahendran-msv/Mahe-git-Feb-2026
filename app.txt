@@ -1,7 +1,6 @@
 Hello Mahe
 The functionality added for checking branch strategy
 this is my own second commit process
-Hello Devops
 
 Hello Devops
-Hello Devops - Master update
+very bad commit for revert checking
